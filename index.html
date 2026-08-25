@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SmartCount</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>SMARTCOUNT</h1>
+
+<h2>Sistema Inteligente de Control de Aforo</h2>
+
+<div class="camara" id="camara">
+
+<canvas id="canvas"></canvas>
+
+</div>
+
+
+</div>
+
+<div class="datos">
+
+<div class="tarjeta">
+
+<h3>Personas</h3>
+
+<p id="personas">0</p>
+
+</div>
+
+<div class="tarjeta">
+
+<h3>Entradas</h3>
+
+<p id="entradas">0</p>
+
+</div>
+
+<div class="tarjeta">
+
+<h3>Salidas</h3>
+
+<p id="salidas">0</p>
+
+</div>
+
+<div class="tarjeta">
+
+<h3>Aforo Máximo</h3>
+
+<p>30</p>
+
+</div>
+
+</div>
+
+<div class="estado">
+
+Estado:
+
+<span id="estado">
+
+🟢 NORMAL
+
+</span>
+
+</div>
+
+<button>
+
+Reiniciar Conteo
+
+</button>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
